@@ -1,5 +1,12 @@
 [
  {
+  "id": "v20261211193038",
+  "titulo": "O Manual de Amanhã",
+  "estilo": "medo",
+  "criado": "2026-12-11T19:33:02",
+  "status": "previa"
+ },
+ {
   "id": "v20261211190127",
   "titulo": "O Algoritmo dos Sonhos",
   "estilo": "medo",
